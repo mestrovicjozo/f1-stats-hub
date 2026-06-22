@@ -1,0 +1,15 @@
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+*.log
+.cache/
+# OS / editor
+.vscode/
+.idea/
+Thumbs.db
+# Seminar build outputs that get regenerated
+seminar/seminar.docx
+# Temp / preview
+seminar/compass-preview.html
